@@ -89,15 +89,15 @@ Where UK data protection law applies, the legal basis depends on the processing 
 
 We may disclose information only as needed in the following circumstances:
 
-- **Hosting and infrastructure:** Gilla Unofficial's backend and database run on third-party hosting infrastructure administered through Apollo Panel. Apollo Panel is the server-management panel and may not be the hosting provider's legal name. The underlying provider may process or access information to host, maintain, secure, or support the infrastructure. The provider's legal name and its applicable processing locations have not yet been confirmed in this policy.
+- **Hosting and infrastructure:** Gilla Unofficial's backend and database are hosted by **Sparked Host LLC**. Apollo Panel is the server-management panel used to administer the hosting environment; it is not the hosting provider's legal name. Sparked Host LLC may process or access information to host, maintain, secure, or support the infrastructure.
 - **Authentication providers:** Discord and Meta receive or process information as part of the sign-in or account-linking flow you initiate. Their own privacy policies also apply to their services.
-- **Legal and safety requirements:** we may disclose information where reasonably necessary to comply with a valid legal obligation, protect users or the service, or investigate serious abuse. We review requests where appropriate and disclose only what is required.
+- **Legal and safety requirements:** we may disclose information where reasonably necessary to comply with a valid legal obligation, protect users or the service, or investigate serious abuse. We review requests where appropriate and disclose only what is required. In the Meta Data Use Checkup, we reported that we had not provided user personal data in response to national-security requests during the preceding 12 months (excluding disclosures in response to court orders), and that we had no formal public-authority request procedures from the listed options in place at the time of that response.
 
 We do not sell, rent, or trade personal information. We do not share Meta Horizon User Data with third parties for their independent advertising or profiling purposes.
 
 ## 6. International processing
 
-The hosting provider's processing locations, including any locations used by its support teams or subprocessors, have not yet been confirmed. Information may therefore be processed outside the United Kingdom. We will identify the actual countries and applicable transfer safeguards once verified; we will not assume that the server's apparent location is the only processing location.
+Based on the processing locations declared in Gilla Unofficial's Meta Data Use Checkup, hosting-related processing may take place in **Singapore and the United States (Miami, Florida)**. Sparked Host LLC may use infrastructure, support teams, or subprocessors in additional locations; the declared locations should not be taken as a guarantee that no other processing or access occurs. Where UK data protection law applies, we will take appropriate steps for any restricted international transfers.
 
 ## 7. How long we keep information
 
