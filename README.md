@@ -1,24 +1,20 @@
 # Gilla Unofficial Privacy Policy
 
-**Published Date** 6 December 2026
-
 **Last updated:** 6 December 2026
 
 This Privacy Policy explains how **Gilla Unofficial** (“Gilla Unofficial”, “we”, “us” or “our”) handles information when you use the Gilla Unofficial website, CODEX, account-linking features, community and moderation features, and any Gilla Unofficial application or game that links to this policy.
 
-Gilla Unofficial is an independently developed project. This policy describes the features currently implemented and those planned for the project. We will update it before introducing a feature that materially changes the information we collect or how we use it.
-
-> **Before publishing:** Replace the contact and hosting-provider placeholders in the “Contact” and “Service providers” sections with verified details. Do not publish this policy with the placeholders still present.
+Gilla Unofficial is an independently developed project. This policy describes current and planned features; planned features are not active unless they are released. We will update this policy before introducing a feature that materially changes the information we collect or how we use it.
 
 ## 1. Who is responsible for your information?
 
-The person operating Gilla Unofficial is responsible for deciding why and how personal information is processed (the data controller, where applicable under data protection law).
+The project is operated by Britania VR. Where UK data protection law applies, the controller is the person or organisation that determines the purposes and means of processing personal information.
 
-**Controller:** [Insert the developer's legal name or the registered legal entity responsible for Gilla Unofficial]
+**Controller:** Britania VR
 
 **Country:** United Kingdom
 
-**Privacy contact:** [Insert a monitored privacy/contact email address]
+**Privacy contact:** Discord username `british_personn` (see Contact section)
 
 ## 2. Information we may handle
 
@@ -53,7 +49,7 @@ The identifier and alias are used to associate your Meta Horizon account with yo
 
 We do not use Meta Horizon account data for advertising, sell it, or use it to track you outside Gilla Unofficial. We do not request your Meta password.
 
-If a future Gilla Unofficial app feature obtains age-category information from Meta, that information will be used only for the relevant age-appropriate access, safety, or platform-compliance purpose. We do not intend to store age-category information in the Gilla Unofficial account database. This statement must be reviewed if the implementation or Meta's requirements change.
+Where the Gilla Unofficial app obtains age-category information from Meta, it is used only for age-appropriate access, safety, or platform-compliance purposes. It is not intended to be stored in the Gilla Unofficial account database. The app's actual API use and handling must remain consistent with this statement and Meta's current requirements.
 
 ### Community and moderation features
 
@@ -87,20 +83,13 @@ We do not sell personal information. We do not use Meta Horizon User Data for ad
 
 ## 4. Legal grounds for processing
 
-Where UK data protection law applies, we rely on an appropriate legal basis for each activity. Depending on the feature and circumstances, this may include:
-
-- **Contract or steps requested before a contract:** to provide an account or feature you choose to use.
-- **Legitimate interests:** to secure, maintain, and improve Gilla Unofficial, prevent abuse, and administer the project, where those interests are not overridden by your rights.
-- **Consent:** where a feature or law requires your consent. You can withdraw consent where processing relies on it.
-- **Legal obligation:** where processing is necessary to comply with applicable law.
-
-We will not treat this list as permission to use information for purposes unrelated to those described in this policy.
+Where UK data protection law applies, the legal basis depends on the processing activity. We generally rely on your request to create an account or link an identity as the basis for providing that feature; legitimate interests in operating, securing, and preventing abuse of the service for necessary security and administration; and legal obligation where the law requires us to retain or disclose information. We rely on consent only where it is the applicable basis, and you may withdraw it where processing is based on consent. Legitimate interests are balanced against your rights and expectations.
 
 ## 5. Who receives information?
 
 We may disclose information only as needed in the following circumstances:
 
-- **Hosting and infrastructure provider:** Gilla Unofficial's backend and database are hosted through a third-party server provider using Apollo Panel. The provider's verified legal name and processing locations should be identified in the published policy and Meta Data Use Checkup. The provider may process or access information to host, maintain, secure, or support the infrastructure.
+- **Hosting and infrastructure:** Gilla Unofficial's backend and database run on third-party hosting infrastructure administered through Apollo Panel. Apollo Panel is the server-management panel and may not be the hosting provider's legal name. The underlying provider may process or access information to host, maintain, secure, or support the infrastructure. The provider's legal name and its applicable processing locations have not yet been confirmed in this policy.
 - **Authentication providers:** Discord and Meta receive or process information as part of the sign-in or account-linking flow you initiate. Their own privacy policies also apply to their services.
 - **Legal and safety requirements:** we may disclose information where reasonably necessary to comply with a valid legal obligation, protect users or the service, or investigate serious abuse. We review requests where appropriate and disclose only what is required.
 
@@ -108,9 +97,7 @@ We do not sell, rent, or trade personal information. We do not share Meta Horizo
 
 ## 6. International processing
 
-Our hosting or service providers may process information in countries other than the United Kingdom. The countries depend on the actual hosting allocation and the provider's infrastructure, support, and subprocessors.
-
-Before publishing this policy and completing Meta's Data Use Checkup, we will verify the relevant provider and processing countries and update this section if necessary. Where required, we use appropriate safeguards for international transfers of personal information.
+The hosting provider's processing locations, including any locations used by its support teams or subprocessors, have not yet been confirmed. Information may therefore be processed outside the United Kingdom. We will identify the actual countries and applicable transfer safeguards once verified; we will not assume that the server's apparent location is the only processing location.
 
 ## 7. How long we keep information
 
@@ -138,7 +125,7 @@ Depending on your location and applicable law, you may have the right to:
 - Withdraw consent where processing relies on consent.
 - Complain to the relevant data protection authority.
 
-To make a request, contact **[Insert privacy contact email]** and explain what you would like us to do. We may need to verify that the request relates to your account before acting.
+To make a request, contact us through the privacy contact listed in Section 14 and explain what you would like us to do. We may need to verify that the request relates to your account before acting.
 
 You can also unlink a third-party identity through any account-management feature Gilla Unofficial provides. Unlinking may stop future use of that identity for sign-in or account association, but it does not necessarily delete the underlying Gilla Unofficial account or records. You can separately request deletion.
 
@@ -146,11 +133,11 @@ For users in the United Kingdom, the relevant supervisory authority is the Infor
 
 ## 9. Account and data deletion
 
-You may request deletion of your Gilla Unofficial account and associated personal information by contacting **[Insert privacy contact email]**.
+You may request deletion of your Gilla Unofficial account and associated personal information by contacting us through the privacy contact listed in Section 14.
 
-We will review and respond to the request, and delete information that we are required to delete and no longer need to retain. Some limited records may remain for a period where necessary to comply with law, resolve disputes, enforce our rules, or protect the service. Where information remains, we will restrict its use to that purpose.
+We will review and respond to the request and delete information that we are required to delete and no longer need to retain. Limited records unrelated to Meta Horizon User Data may remain where necessary to comply with law, resolve disputes, enforce our rules, or protect the service; where retained, they will be restricted to that purpose.
 
-Meta's developer policy also requires an accessible route for users to request deletion of Meta Horizon User Data. Gilla Unofficial will handle such requests through the contact method above and will remove the relevant linked identity and associated Meta data when required.
+You may also request deletion of Meta Horizon User Data through the same contact route. We will delete the relevant Meta Horizon User Data without undue delay when required by applicable Meta policy and law. Any permitted retention of other records will not be used as a reason to retain Meta Horizon User Data that must be deleted.
 
 ## 10. Security
 
@@ -179,10 +166,10 @@ We may update this Privacy Policy when Gilla Unofficial's features, data practic
 For privacy questions, access or deletion requests, or concerns about this policy, contact:
 
 **Gilla Unofficial Privacy Contact**  
-Discord Username: british_personn  
+Discord: `british_personn`  
 Controller: Britania VR  
 Country: United Kingdom
 
 ---
 
-This document is a practical privacy-policy draft for Gilla Unofficial's described features, not legal advice. Confirm that it matches the deployed code, actual provider contracts and data locations, and the features submitted to Meta before publishing. Update it whenever actual data practices change.
+This policy is intended to describe Gilla Unofficial's data practices and is not legal advice. It must be kept aligned with the deployed code, the hosting provider's actual terms and processing locations, and the features submitted to Meta. Update it whenever actual data practices change.
